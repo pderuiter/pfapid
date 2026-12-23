@@ -41,7 +41,7 @@ variables:
   # usable on workstations and runners.
   BUILD_PLATFORMS: "openbsd/amd64,linux/amd64"
   # Must be >= the go line in go.mod (GOTOOLCHAIN=local in the image).
-  BASE_GO_VERSION: "1.2.0"
+  BASE_GO_VERSION: "1.4.0"
   # -coverpkg: coverage across packages (cmd/pfapid tests exercise
   # internal/pki), which is what SonarQube reads from coverage.out. By module
   # path, not ./...: the job's GOPATH (.go/) is inside the checkout, and
